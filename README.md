@@ -9,6 +9,10 @@ This project demonstrates a common client automation pattern:
 5. Log each row outcome.
 6. Send a summary email when configured.
 
+## Demo
+
+![Google Sheets automation results](docs/demo.png)
+
 It supports a local CSV mode for quick testing and a Google Sheets mode for a complete cloud automation demonstration. Summary emails are sent through SMTP when configured.
 
 ## Setup
