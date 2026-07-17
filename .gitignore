@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets and Google OAuth tokens
+.env
+credentials.json
+token.json
+
+# Generated runtime output
+logs/
+sample_sheet_processed.csv
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

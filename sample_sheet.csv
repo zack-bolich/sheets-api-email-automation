@@ -1,0 +1,5 @@
+id,name,email,zip_code,status,api_result,error_message,processed_at
+1,Acme Supplies,test1@example.com,97201,pending,,,
+2,River City Books,test2@example.com,98660,pending,,,
+3,Invalid Example,test3@example.com,00000,pending,,,
+4,Already Processed,test4@example.com,10001,complete,"{""city"": ""New York"", ""state"": ""NY""}",,
