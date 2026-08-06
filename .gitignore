@@ -4,12 +4,23 @@ __pycache__/
 
 # Local secrets and Google OAuth tokens
 .env
+.env.*
+!.env.example
 credentials.json
 token.json
+client_secret*.json
+*.pem
+*.key
 
 # Generated runtime output
 logs/
 sample_sheet_processed.csv
+*.log
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Editor and operating-system files
 .vscode/
